@@ -1,0 +1,18 @@
+# Minimal manifest for Director agent repo (JessiP23/kortix-agent).
+# Uses platform default sandbox — no custom Dockerfile required.
+kortix_version = 1
+
+[project]
+name = "director-agent"
+description = "WM Studio Director — Kortix OpenCode agent + production skills"
+
+[env]
+required = []
+optional = []
+
+# Platform default sandbox (ubuntu + Kortix runtime). Do NOT set default = "dev"
+# unless you add .kortix/Dockerfile — that causes snapshot build failures.
+[sandbox]
+
+[opencode]
+config_dir = ".kortix/opencode"
