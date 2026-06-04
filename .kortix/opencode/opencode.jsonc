@@ -1,0 +1,36 @@
+{
+  // OpenCode configuration for Director agent
+  // This configures the Kortix OpenCode runtime for WM Studio's Director
+
+  // Models: OpenRouter models for Director
+  "models": {
+    "openrouter": {
+      "provider": "openrouter",
+      "apiKey": "{{env.OPENROUTER_API_KEY}}",
+      "baseUrl": "https://openrouter.ai/api/v1"
+    }
+  },
+
+  // Default model for Director
+  "defaultModel": "openrouter:anthropic/claude-3.5-sonnet",
+
+  // MCP servers: Director uses Kortix's MCP integration
+  // External tools are configured through Kortix's MCP server system
+  "mcpServers": {
+    // Composio integration is handled by Kortix
+    // Additional MCP servers can be added here
+  },
+
+  // Skills: Director production skills
+  "skills": [
+    "director-production/briefing",
+    "director-production/generation",
+    "director-production/editing",
+    "director-production/review"
+  ],
+
+  // Permissions: Full access for Director
+  "permissions": {
+    "*": "allow"
+  }
+}
